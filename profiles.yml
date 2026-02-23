@@ -1,0 +1,13 @@
+BTC:
+  outputs:
+    dev:
+      account: TACMDDC-PMC22802
+      database: BTC
+      password: Dy200111230000
+      role: ACCOUNTADMIN
+      schema: DBT_DYXIE
+      threads: 1
+      type: snowflake
+      user: Rinne
+      warehouse: LARGE_WH
+  target: dev
